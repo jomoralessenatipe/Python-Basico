@@ -1,7 +1,7 @@
 """
 Crear un progama que permita ingresar dos fechas y
-Calcular cuantos dias y semanas hay entre ellas utilize
-El Modulo datetime
+Calcular cuantos dias y semanas hay entre ellas 
+Sugerencia: utilizar el módulo datetime
 """
 from datetime import datetime
 fecha1 = input("Ingrese la primera fecha (dd/mm/aaaa):")
@@ -12,6 +12,5 @@ diferencia = abs(f2 - f1)
 dias = diferencia.days
 semanas = dias//7
 dias_restantes = dias % 7
-print(f"Los dias trabajado {dias}")
-print(f"Las semanas trabajadas {semanas}")
-print(f"Los dias restantes {dias_restantes}")
+print(f"Los dias entre ambas fechas      {dias}")
+print(f"Las semanas entre ambas fechas   {semanas} con {dias_restantes} días")

@@ -2,22 +2,23 @@
 #     print(i)
 # else:
 #     print("El Recorrido ok")  
-# numeros = [10,20,30,40,50]
-# encontrado = False #FLAG
-# for numero in numeros:
-#     if numero == 50:
-#         encontrado=True
-#         break
-# if encontrado: #ESTO SE REALIZADA CUANDOA VARIABLE ES TRUE
-#      print("EXITO")
-# else:
-#     print("NO EXITO")
+#buscar = int(input("Ingresa un número a buscar:"))
+#numeros = [10,20,30,40,50]
+#encontrado = False #FLAG
+#for numero in numeros:
+#    if numero == buscar:
+#        encontrado=True
+#        break
+#if encontrado: #ESTO SE REALIZADA CUANDOA VARIABLE ES TRUE
+#     print("EXITO")
+#else:
+#    print("NO EXITO")
 
 encontrado = False
 alumnos = ["Magaly","Maria","Oscar","Domini","Luis"]
 alumno = input("Ingrese el alumno a buscar:")
 for alu in alumnos:
-    if alumno==alu:
+    if alumno.lower()==alu.lower():
         encontrado=True
         break
 if encontrado:

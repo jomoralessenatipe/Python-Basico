@@ -1,24 +1,24 @@
 productos = "CAFE","PAN","CAFE","GALLETA","GASEOSA"
-#print(type(productos)) #Averiguar que tipo d datos es la variable
+print(type(productos)) #Averiguar que tipo d datos es la variable
 
 """
 COMPROBAR SI UN PRODUCTO EXISTE
 """
-# if "PAN" in productos:
-#     print("El Producto esta disponible")
-# else:
-#     print("El Producto NO esta disponible")
+if "PAN" in productos:
+    print("El Producto esta disponible")
+else:
+    print("El Producto NO esta disponible")
 
 """
 CONTAR LAS APARACIONES DE UN VALOR
-print(f"Veces que aparecio la palabra cafe {productos.count("CAFE")}")
 """
+print(f"Veces que aparecio la palabra CAFE {productos.count("CAFE")}")
 
 
 """
 OBTENER LA POSICION DE LA PRIMERA CONCIDENCIA
-print(f"POSICION DE PAN {productos.index("CAFE")}")
 """
+print(f"POSICION DE PAN {productos.index("PAN")}")
 
 """
 DESEMPAQUETAR 

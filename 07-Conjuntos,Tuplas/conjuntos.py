@@ -12,11 +12,16 @@ alumnos = ["Diego","Oscar","Luis","Maria","Magaly","Maria"]
 """
 Convirtiendo la lista a conjuntos
 """
+print(alumnos)
 alumnos_unicos = set (alumnos)
+print(alumnos_unicos)
 "Agregar"
 alumnos_unicos.add ("Dominique") #Agrega un elemento
-alumnos_unicos.update(["Manuel","Percy"]) #Agrega varios
+print(alumnos_unicos)
+alumnos_unicos.update(["Manuel","Percy","Framchesko","Jonel"]) #Agrega varios
+print(alumnos_unicos)
 "Eliminar "
 alumnos_unicos.remove("Percy") #Elimina item - no error
-alumnos_unicos.discard("Carlos") #Discard 
+print(alumnos_unicos)
+alumnos_unicos.remove("Carlos") #Discard 
 print(alumnos_unicos)

@@ -22,6 +22,7 @@ for sueldo in sueldos:
     elif sueldo<2000:
         menos_2000 += 1
     elif 3000>=sueldo and sueldo>=2000:
+        dosatres += 1
         sueldo = (sueldo * 0.1) + sueldo
     elif sueldo== 4000:
         print(sueldo)
@@ -29,3 +30,4 @@ for sueldo in sueldos:
     #print(sueldo)
 print(f"La cantidad de sueldos calculados son {cant_sueldos}")
 print(f"La cantidad de trabajadores que ganan menos de 2000 soles son {menos_2000}")
+print(f"La cantidad de trabajadores que ganan entre 2000 y 3000 soles son {dosatres}")

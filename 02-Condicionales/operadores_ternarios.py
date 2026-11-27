@@ -5,6 +5,11 @@ edad =17
 mensaje="mayor de edad" if edad>=18 else "menor de edad"
 print(mensaje)
 
+edad =17
+mensaje="Menor de 15" if edad<15 else "menor de 18" if edad<18 else "menor de 21" if edad<21 else "mayor de 21"
+print("Segundo mensaje: " + mensaje)
+
+
 nota=11
 resultado = "Aprobado" if nota>=11 else "Desaprobado"
 print(resultado)
